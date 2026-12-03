@@ -1,0 +1,11 @@
+.venv/
+models/
+tmp/
+*.wav
+__pycache__/
+.env
+.venv-wakeword/
+third_party/
+voices/
+training_data/
+modelo_sexta/
